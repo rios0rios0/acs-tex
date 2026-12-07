@@ -151,7 +151,7 @@ A review that raises noise gets ignored. Do not report these:
 
 - The Portuguese prose and Portuguese section names — the paper's language is deliberate.
 - The vendored `IEEEtran.cls` and `IEEEtran*.bst` files.
-- The absence of `make`, lint, or CI tooling.
+- The absence of `make`, lint, or LaTeX compilation in CI.
 - Anything the guide does not require and this file does not list, unless it is a genuine correctness or security defect — say so plainly and label it a Suggestion.
 
 ## Review output format

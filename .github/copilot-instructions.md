@@ -148,7 +148,9 @@ conventions, branching strategy, and code review standards.
 1. Create a new top-level directory named after the paper title.
 2. Copy the `IEEEtran.cls`, `IEEEtran.bst`, and `IEEEtranS.bst` class files into the new
    `article/` subdirectory.
-3. Create `document.tex` and `references.bib` following the existing paper as a template.
+3. Copy `listings/c/style.sty` into the new `article/listings/c/` — `document.tex` loads it with
+   `\usepackage{listings/c/style}`, so a paper based on the existing one fails to compile without it.
+4. Create `document.tex` and `references.bib` following the existing paper as a template.
 
 ## Troubleshooting
 

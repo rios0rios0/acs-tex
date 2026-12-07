@@ -1,0 +1,3 @@
+kind: 'Changed'
+body: 'refreshed `AGENTS.md` and `.github/copilot-instructions.md` to list `listings/c/style.sty` among the files a new paper needs, and corrected `.github/skills/code-review/SKILL.md`, which claimed the repository has no CI tooling'
+time: '2026-12-07T07:17:57.929897222Z'

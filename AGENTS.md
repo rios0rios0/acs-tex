@@ -26,7 +26,7 @@ The four-step cycle is required for correct bibliography and cross-references. A
 - Primary language: Brazilian Portuguese (`\selectlanguage{brazil}`); English loaded as secondary via `babel`.
 - Source encoding: UTF-8 (`\usepackage[utf8]{inputenc}`).
 - C code listings use the custom style at `listings/c/style.sty`.
-- Each paper lives in its own top-level directory with an `article/` subdirectory containing the IEEEtran class/style files, `document.tex`, and `references.bib`.
+- Each paper lives in its own top-level directory with an `article/` subdirectory containing the IEEEtran class/style files, `document.tex`, `references.bib`, and `listings/c/style.sty` (loaded by `document.tex` via `\usepackage{listings/c/style}`; a paper copied from the existing one fails to compile without it).
 
 ## CI
 
